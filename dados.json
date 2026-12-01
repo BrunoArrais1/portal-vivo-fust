@@ -20,6 +20,26 @@
     "UF": "PR"
   },
   {
+    "INEP": 52032264,
+    "ESCOLA": "ESCOLA MUNICIPAL SAO VICENTE",
+    "ID": 2237567,
+    "PARCEIRA": "DELFIA",
+    "LINK": "VIVO",
+    "DESIGNADOR": "N/A",
+    "MUNICIPIO": "BELA VISTA DE GOIAIS",
+    "UF": "GO"
+  },
+  {
+    "INEP": 33073112,
+    "ESCOLA": "0312011 EM PERNAMBUCO",
+    "ID": 2236997,
+    "PARCEIRA": "MAMINFO",
+    "LINK": "VIVO",
+    "DESIGNADOR": "N/A",
+    "MUNICIPIO": "RIO DE JANEIRO",
+    "UF": "RJ"
+  },
+  {
     "INEP": 52023508,
     "ESCOLA": "ESCOLA MUNICIPALIZADA JERONIMO JOSE DA SILVA",
     "ID": 2236661,
