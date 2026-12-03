@@ -47,7 +47,7 @@
     "LINK": "VIVO",
     "DESIGNADOR": "N/A",
     "MUNICIPIO": "SAO LOURENCO DA MATA",
-    "UF": "RJ"
+    "UF": "PE"
   },
   {
     "INEP": 52023508,
@@ -168,6 +168,16 @@
     "DESIGNADOR": "Designacao NAVA: 2408297",
     "MUNICIPIO": "CONGONHINHAS",
     "UF": "PR"
+  },
+  {
+    "INEP": 31273937,
+    "ESCOLA": "CMEI ADINEIA GONCALVES SICUPIRA",
+    "ID": 0,
+    "PARCEIRA": "PENDENTE",
+    "LINK": "NAVA",
+    "DESIGNADOR": "Designacao NAVA: 2408257",
+    "MUNICIPIO": "PONTO DOS VOLANTES",
+    "UF": "MG"
   },
   {
     "INEP": 26183730,
