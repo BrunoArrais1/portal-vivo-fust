@@ -883,21 +883,35 @@ function voltarPortal(){
 }
 function validarChamado(){
 
-    const chamado =
-        document.getElementById("chamado").value.trim();
+ const chamado =
+ document.getElementById("chamado")
+ .value
+ .trim()
+ .toUpperCase();
 
-    if(!chamado){
+ if(!chamado){
 
-        mostrarAviso(
-    "Preencha o campo Chamado Vivo."
-);
+  mostrarAviso(
+   "Preencha o campo Chamado Vivo."
+  );
 
-        document.getElementById("chamado").focus();
+  document.getElementById("chamado").focus();
 
-        return false;
-    }
+  return false;
+ }
 
-    return true;
+ if(!chamado.startsWith("INC")){
+
+  mostrarAviso(
+   "O Chamado Vivo deve iniciar com 'INC'. Exemplo: INC123456789."
+  );
+
+  document.getElementById("chamado").focus();
+
+  return false;
+ }
+
+ return true;
 }
 
 function definirFalha(texto){
