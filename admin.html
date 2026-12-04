@@ -530,16 +530,13 @@ function carregarRanking(){
 
             html += `
                 <div class="item-ranking">
-
                     <span>
                         ${posicao}
                         ${item.nome}
                     </span>
-
                     <b>
                         ${item.total}
                     </b>
-
                 </div>
             `;
 
@@ -623,9 +620,11 @@ const usuarios = {
     "sabrina.santos": "80999721",
     "vanusa.almeida": "80514463",
     "vitor.pereira": "80919751",
-    "willians.santos": "80544584"
+    "willians.santos": "80544584",
     "mateus.santos": "81092062",
-    "luana.rocha": "81093468"
+    "luana.rocha": "81093468",
+    "henrique.perazzo": "81097499",
+    "anajulia.angelo": "81097492"
 
 };
 function carregarIndicadorUso(){
@@ -640,7 +639,7 @@ function carregarIndicadorUso(){
 
         Number(localStorage.getItem("uso_informacoes") || 0);
 
-    const totalUsuarios = 29;
+    const totalUsuarios = Object.keys(usuarios).length;
     const totalAdmins = 2;
 
 document.getElementById(
@@ -660,9 +659,7 @@ document.getElementById(
         (totalUtilizacoes / totalUsuarios)
         .toFixed(2);
 
-    document.getElementById(
-        "indicadorUso"
-    ).innerHTML = `
+    document.getElementById("indicadorUso").innerHTML = `
 
         <div class="indicador-uso">
 
@@ -810,24 +807,15 @@ function carregarUsuariosAtivos(){
                 }
 
                 html += `
-
                     <div class="item-usuario">
-
                         <span>
-
                             ${medalha}
                             ${item.usuario}
-
                         </span>
-
                         <b>
-
                             ${item.total}
-
                         </b>
-
                     </div>
-
                 `;
 
             }
