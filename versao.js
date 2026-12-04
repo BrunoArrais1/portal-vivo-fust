@@ -1,3 +1,3 @@
-const VERSAO_PORTAL = "3.4.1";
+const VERSAO_PORTAL = "3.4.9";
 
-const DATA_ATUALIZACAO = "08/09/2026";
+const DATA_ATUALIZACAO = "04/12/2026";
