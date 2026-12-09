@@ -11100,6 +11100,36 @@
     "UF": "AL"
   },
   {
+    "INEP": 41365968,
+    "ESCOLA": "SAO JOSE C M E I",
+    "ID": 2212082,
+    "PARCEIRA": "DELFIA",
+    "LINK": "ARION",
+    "DESIGNADOR": "VIVO.PR.BLIVR000288",
+    "MUNICIPIO": "XAMBRE",
+    "UF": "PR"
+  },
+  {
+    "INEP": 41365968,
+    "ESCOLA": "SAO JOSE C M E I",
+    "ID": 2212082,
+    "PARCEIRA": "DELFIA",
+    "LINK": "ARION",
+    "DESIGNADOR": "VIVO.PR.BLIVR000288",
+    "MUNICIPIO": "XAMBRE",
+    "UF": "PR"
+  },
+  {
+    "INEP": 43129404,
+    "ESCOLA": "EMEIF BENTO GONCALVES",
+    "ID": 2212154,
+    "PARCEIRA": "MAMINFO",
+    "LINK": "ARION",
+    "DESIGNADOR": "VIVO.RS.BLIVR000436",
+    "MUNICIPIO": "CARAA",
+    "UF": "RS"
+  },
+  {
     "INEP": 27052737,
     "ESCOLA": "CRECHE MUNICIPAL VOVO OZANA BEDA",
     "ID": 1919934,
