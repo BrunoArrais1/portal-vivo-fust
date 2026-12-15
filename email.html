@@ -783,34 +783,21 @@ mostrarAviso(
             registro.UF || "";
 
         
-const linkParceira =
-    (registro.LINK || "")
-    .trim()
-    .toUpperCase();
+const linkParceira = String(registro.LINK || "")
+ .trim()
+ .toUpperCase();
 
-document.getElementById(
-    "grupoBandaLarga"
-).style.display =
+const ehBandaLarga =
+ linkParceira.includes("ARION") ||
+ linkParceira.includes("NAVA");
 
-(
-    linkParceira === "ARION" ||
-    linkParceira === "NAVA"
-)
+document.getElementById("grupoBandaLarga").style.display =
+ ehBandaLarga ? "flex" : "none";
 
-? "flex"
-: "none";
+document.getElementById("grupoDesignador").style.display =
+ ehBandaLarga ? "block" : "none";
         
-    document.getElementById(
-    "grupoDesignador"
-).style.display =
-(
-    linkParceira === "ARION" ||
-    linkParceira === "NAVA"
-)
-? "block"
-: "none";
-        
-const campoParceira =
+    const campoParceira =
     document.getElementById("parceira");
 
 if(
@@ -848,19 +835,12 @@ if(ehCuritibaPR()){
 
 }
 
-if(
-    registro.LINK &&
-    (
-        registro.LINK.trim().toUpperCase() === "ARION" ||
-        registro.LINK.trim().toUpperCase() === "NAVA"
-    )
-){
-
-    mostrarAviso(
-        "⚠️ ATENÇÃO:<br><br>Trata-se de Link Banda Larga."
-    );
-
+if(ehBandaLarga){
+ mostrarAviso(
+ "⚠️ ATENÇÃO:<br><br>Trata-se de Link Banda Larga."
+ );
 }
+
 }
     catch(erro){
 
@@ -1150,8 +1130,12 @@ function acionarBandaLarga(){
     return;
 
 }
-    const emailDestino =
-        emails[linkParceira];
+const emailDestino =
+ linkParceira.includes("ARION")
+ ? emails["ARION"]
+ : linkParceira.includes("NAVA")
+ ? emails["NAVA"]
+ : "";
 
     if(!emailDestino){
 
