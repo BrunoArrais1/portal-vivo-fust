@@ -847,20 +847,20 @@ if(avisos.length > 0){
   avisos.join("<br><br>")
  );
 }
-    catch(erro){
 
-        console.error(erro);
+} catch(erro){
+ console.error(erro);
 
-        mostrarAviso(
-    "Erro ao ler o arquivo dados.json."
-);
-
-    }
+ mostrarAviso(
+  "Erro ao ler o arquivo dados.json."
+ );
+}
 
 }
-function voltarPortal(){
 
-    window.location.replace(
+function voltarPortal(){
+    
+window.location.replace(
         "index.html?v=" +
         Date.now()
     );
