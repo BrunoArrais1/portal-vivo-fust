@@ -827,20 +827,25 @@ if(
 document.getElementById("designador").value =
     registro.DESIGNADOR || "";
 
+let avisos = [];
+
 if(ehCuritibaPR()){
-
-    mostrarAviso(
-        "⚠️ ATENÇÃO:<br><br>INEP de Curitiba/PR, será necessário os dados do técnico com antecedência."
-    );
-
-}
-
-if(ehBandaLarga){
- mostrarAviso(
- "⚠️ ATENÇÃO:<br><br>Trata-se de Link Banda Larga."
+ avisos.push(
+  "INEP de Curitiba/PR. Será necessário enviar os dados do técnico com antecedência."
  );
 }
 
+if(ehBandaLarga){
+ avisos.push(
+  "Trata-se de Link Banda Larga."
+ );
+}
+
+if(avisos.length > 0){
+ mostrarAviso(
+  "⚠️ ATENÇÃO:<br><br>" +
+  avisos.join("<br><br>")
+ );
 }
     catch(erro){
 
