@@ -560,6 +560,26 @@
     "UF": "MG"
   },
   {
+    "INEP": 41000072,
+    "ESCOLA": "CRISTIANO BARBON E M C EF",
+    "ID": 2212441,
+    "PARCEIRA": "DELFIA",
+    "LINK": "ARION",
+    "DESIGNADOR": "VIVO.PR.BLIVR000281",
+    "MUNICIPIO": "ALTO PARANA",
+    "UF": "PR"
+  },
+  {
+    "INEP": 29368600,
+    "ESCOLA": "ESCOLA MUNICIPAL TIA COLO",
+    "ID": 2211595,
+    "PARCEIRA": "MAMINFO",
+    "LINK": "ARION",
+    "DESIGNADOR": "VIVO.BA.BLIVR000061",
+    "MUNICIPIO": "ALMADINA",
+    "UF": "BA"
+  },
+  {
     "INEP": 32123051,
     "ESCOLA": "CMEI MARIA KNIDEL LUBE",
     "ID": 2212094,
@@ -848,6 +868,16 @@
     "DESIGNADOR": "Designacao NAVA: 2211798",
     "MUNICIPIO": "SAO GABRIEL",
     "UF": "BA"
+  },
+  {
+    "INEP": 41374860,
+    "ESCOLA": "ANJO GABRIEL C M E I",
+    "ID": 2212189,
+    "PARCEIRA": "MAMINFO",
+    "LINK": "NAVA",
+    "DESIGNADOR": "Designacao NAVA: 2212189",
+    "MUNICIPIO": "HONORIO SERPA",
+    "UF": "PR"
   },
   {
     "INEP": 43186840,
